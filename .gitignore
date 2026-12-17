@@ -1,0 +1,28 @@
+# Local bot secrets, config & runtime state
+.env
+groups.json
+state.json
+state.json.corrupt.*
+runtime_settings.json
+.restart_notice.json
+*.tmp
+
+# Runtime uploads & sandboxes
+.telegram_uploads/
+chat_sandbox/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & OS/IDE artifacts
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "chat_id": -1001234567890,
+      "name": "My Project Workspace (Full Agent)",
+      "allow_computer_access": true,
+      "working_dir": "C:\\Path\\To\\MyProject",
+      "model": "gemini-4-argon",
+      "effort": "high",
+      "approval_mode": "default",
+      "timeout_seconds": 1200
+    },
+    {
+      "chat_id": -1009876543210,
+      "name": "Discussion Group (Chat-Only)",
+      "allow_computer_access": false,
+      "model": "gemini-4-neon",
+      "effort": "medium",
+      "system_prompt": "Respond concisely and to the point."
+    },
+    {
+      "chat_id": 123456789,
+      "name": "User Private Chat",
+      "allow_computer_access": false,
+      "model": "gemini-4-neon",
+      "effort": "medium"
+    }
+  ]
+}
