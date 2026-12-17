@@ -49,7 +49,7 @@ agy
 ### 2. Install Python Dependencies
 
 ```powershell
-git clone https://github.com/<your-username>/Telegravity.git
+git clone https://github.com/liapunartem/Telegravity.git
 cd Telegravity
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
